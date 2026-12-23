@@ -1,0 +1,30 @@
+
+# Core data science and machine learning
+ipykernel
+numpy
+pandas
+scikit-learn
+nltk
+joblib
+
+# Backend API
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+
+# PDF and URL processing
+pypdf
+httpx
+trafilatura
+
+# AI-powered fact-checking
+groq
+tavily-python
+python-dotenv
+
+# Authentication and database
+SQLAlchemy
+PyJWT
+pwdlib[argon2]
+email-validator
